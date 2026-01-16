@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swarali Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(0, 0, 33);
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: centre;
+            height: 80px;
+            background-color: rgb(18, 18, 62);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: centre;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: rgb(153, 153, 226);
+        }
+
+        main hr {
+            border: 0;
+            background: #9c97f1;
+            height: 1.2px;
+            margin: 60px 84px;
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .firstSection {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 130px 0;
+        }
+
+        .firstSection>div {
+            width: 30%;
+        }
+
+        .leftSection {
+            font-size: 3rem;
+        }
+
+        .leftSection .buttons {
+            padding: 50px 0;
+        }
+
+        .leftSection .btn {
+            padding: 12px;
+            background: #1e2167;
+            color: white;
+            border: 2px solid white;
+            font-size: 20px;
+            cursor: pointer;
+
+        }
+
+        .rightSection img {
+            width: 80%;
+            margin: 50px 0;
+
+        }
+
+        .purple {
+            color: rgb(170, 107, 228);
+        }
+
+        .text-gray {
+            color: gray;
+        }
+
+        .secondSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 80vh;
+        }
+
+        .secondSection h1 {
+            font-size: 1.9rem;
+        }
+
+        .secondSection .box {
+            background: white;
+            width: 76vw;
+            height: 2px;
+            margin: 56px;
+            display: flex;
+        }
+
+        .secondSection .vertical {
+            height: 93px;
+            width: 1px;
+            background-color: white;
+            margin: 0 170px;
+        }
+
+        .vertical-title {
+            position: relative;
+            top: 75px;
+            width: 150px;
+        }
+
+        .vertical-desc {
+            position: relative;
+            top: 86px;
+            color: gray;
+            width: 150px;
+            font-size: 9px;
+        }
+
+        .thirdSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 80vh;
+            position: relative;
+            top: -200px;
+        }
+
+        .thirdSection .title {
+            width: 100px;
+            position: relative;
+            padding-left: 25px;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .title::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 20px;
+            color: white;
+        }
+
+        footer {
+            background-color: #0e0e1a;
+            margin-top: -460px;
+        }
+
+        .footer {
+            display: flex;
+            padding: 23px 122px;
+            justify-content: space-evenly;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer>div {
+            width: 223px;
+        }
+
+        footer .footer-rights {
+            width: 100%;
+            text-align: center;
+            color: gray;
+            padding: 12px 0;
+        }
+
+        .resume-hover {
+            position: relative;
+        }
+
+        .preview {
+            display: none;
+            position: absolute;
+            top: -220px;
+            left: 0;
+            width: 200px;
+            height: 200px;
+            background: #fff;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .resume-hover:hover .preview {
+            display: block;
+        }
+
+        .preview iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Swarali's Portfolio</div>
+            <div class="right"></div>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/">About Us</a></li>
+                <li><a href="/">Skills</a></li>
+                <li><a href="/">Projects</a></li>
+                <li><a href="/">Contact Me</a></li>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hi,My Name is <span class="purple">Swarali</span>
+                <div>and I am a passionate</div>
+                <div>Web Developer</div>
+                <div class="buttons">
+                    <a href="swara_resume.pdf" target="_blank" class="btn resume-hover">
+                        Download Resume
+                        <span class="preview">
+                            <iframe src="resume/swara_resume.pdf"></iframe>
+                        </span>
+                    </a>
+                    <a href="https://github.com/Swarali388" target="_blank" class="btn">
+                        Visit GitHub
+                    </a>
+                </div>
+            </div>
+            <div class="rightSection">
+                <img src="bg.png" alt="Portfolio Image">
+
+
+            </div>
+        </section>
+        <hr>
+        <section class="secondSection">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Work Experience and Projects</h1>
+
+            <div class="box">
+                <div class="vertical">
+                    <div class="vertical-title">
+                        AICTE Intern
+                    </div>
+                    <div class="vertical-desc">
+                        Developed a chatbot using NLP techniques including vectorization and logistic regression.
+                        Integrated the chatbot with Streamlit for a functional web-based interface.
+                        Tools:Python,Jupyter Notebook,Streamlit,Logistic Regression
+
+                    </div>
+                </div>
+                <div class="vertical">
+                    <div class="vertical-title">
+                        ATM Simulator
+                    </div>
+                    <div class="vertical-desc">
+                        A java based ATM system where users can sign up and receive a unique card number
+                        Features:login,deposit,withdrawal,mini statement,PIN change and balance enquiry
+                        Tech stack:Java,MySQL,Apache Netbeans,MySQL Workbench
+                    </div>
+                </div>
+                <div class="vertical">
+                    <div class="vertical-title">
+                        Chatbot using NLP
+                    </div>
+                    <div class="vertical-desc">
+                        Build an intent-based chatbot using machine learning techniques.
+                        Processed dataset using vectorization methods,trained logistic regression model
+                        to classify intents.Deployed the chatbot using Streamlit for real time
+                        user interaction.
+                        Tech stack:Python,Jupyter Notebook,Streamlit,Logistic Regression
+                    </div>
+                </div>
+
+        </section>
+
+        <section class="thirdSection">
+            <h1>Technical Skills</h1>
+            <div class="title">Core Java</div>
+            <div class="title">C++</div>
+            <div class="title">HTML</div>
+            <div class="title">CSS</div>
+            <div class="title">JavaScript</div>
+            <div class="title">MySQL</div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Swarali's Developer Portfolio</h3>
+            </div>
+            <div class="footer-second">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                </ul>
+            </div>
+            <div class="footer-third">
+                <ul>
+                    <li>Services</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-rights">
+            Copyright &#169; swaralisportfolio.com | All rights reserved
+        </div>
+    </footer>
+
+</body>
+
+</html>
